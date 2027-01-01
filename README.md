@@ -134,7 +134,9 @@ These recommendations are hypotheses to validate, not proven causes or measured 
 ## Data and metric limitations
 
 - **Dataset:** Event-level e-commerce records with timestamps, event types, product and category identifiers, brand, price, user ID and session ID.
-- **Source and licence:** Add the original dataset URL and licence here before public distribution, and confirm permission to redistribute its records, including the data embedded in a PBIX file.
+- **Dataset source:** [eCommerce events history in electronics store](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-electronics-store), published by Michael Kechinov on Kaggle.
+- **Data provider:** [REES46 Marketing Platform](https://rees46.com/).
+- **Licence:** Data files © Original Authors. Raw data is not redistributed in this repository.
 - Category cart and purchase rates divide event counts by view-event counts. They are not sequential customer conversion or cart abandonment rates.
 - Session abandonment means a cart session had no recorded purchase in that same session. A purchase in a later session is not captured by this definition.
 - Cart-to-purchase user rate measures overlap between users with cart and purchase events within the observed period; it does not establish the order of those events.
